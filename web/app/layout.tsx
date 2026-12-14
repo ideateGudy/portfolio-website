@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { MotionProvider } from "@/components/motion/MotionProvider";
 import { ToastViewport } from "@/components/ui/Toast";
-import { InteractiveCursor } from "@/components/ui/InteractiveCursor";
 import { AnalyticsTracker } from "@/components/analytics/AnalyticsTracker";
 
 const geistSans = Geist({
@@ -88,7 +87,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <MotionProvider>
           {children}
           <ToastViewport />
-          <InteractiveCursor />
           <AnalyticsTracker />
         </MotionProvider>
       </body>
