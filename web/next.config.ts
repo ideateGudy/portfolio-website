@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
   // Minify server-side bundles: smaller functions → faster cold start → fewer GB-Hrs.
   experimental: {
     serverMinification: true,
+    agentUpgrade: "security",
   },
   images: {
     remotePatterns: [
