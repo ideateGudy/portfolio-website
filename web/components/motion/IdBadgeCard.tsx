@@ -9,7 +9,7 @@ import type { ProfileContent, SocialsContent } from '@/lib/content';
 
 type Props = {
   profile: ProfileContent;
-  avatar: string;
+  avatar?: string;
   currentFocus: string;
   socials: SocialsContent;
 };
