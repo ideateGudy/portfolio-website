@@ -11,6 +11,7 @@ import { Education } from '@/components/site/Education';
 import { Writing } from '@/components/site/Writing';
 import { Contact } from '@/components/site/Contact';
 import { ContactModal } from '@/components/site/ContactModal';
+import { ScrollProgress } from '@/components/motion/ScrollProgress';
 import { getContent, getLatestPosts, getProjects } from '@/lib/api';
 import { parseContent } from '@/lib/content';
 
@@ -44,8 +45,13 @@ export default function Home() {
   return (
     <Suspense
       fallback={
-        <main id="main-content" className="mx-auto min-h-[60vh] max-w-6xl px-4 py-14 sm:px-6">
-          <p className="text-sm text-muted">Loading portfolio…</p>
+        <main id="main-content" aria-busy="true" className="relative min-h-[60vh] w-full">
+          <div className="fixed inset-x-0 top-0 z-50 h-0.5 overflow-hidden bg-line/20">
+            <div className="h-full w-1/3 bg-accent animate-[indeterminate_1.2s_infinite_linear]" />
+          </div>
+          <div className="flex min-h-[60vh] items-center justify-center p-6">
+            <div aria-hidden="true" className="h-8 w-8 animate-spin rounded-full border-2 border-line border-t-accent" />
+          </div>
         </main>
       }
     >
@@ -93,6 +99,7 @@ async function HomeContent() {
 
   return (
     <div id="top">
+      <ScrollProgress />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }} />
       <Navbar name={c.profile.name} resumeUrl={c.resumeUrl} visibility={vis} />

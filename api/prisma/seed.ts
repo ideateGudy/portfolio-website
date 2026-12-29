@@ -195,19 +195,19 @@ async function main() {
     projects: {
       title: 'Selected work',
       subtitle: 'Projects',
-      sectionTitle: 'A small selection of recent projects',
+      sectionTitle: 'Featured products & systems',
       sectionSubtitle:
-        'Real-world applications crafted with modern frontend architecture, interactive animations, and responsive design.',
+        'Production-grade platforms including VendDocket, WolePass, and Jamyrix — built with Next.js, NestJS, TypeScript, and resilient cloud infrastructure.',
     },
     contact: {
       title: 'Contact',
       subtitle: 'Reach out',
-      heading: 'Ready to take your digital presence to the next level?',
+      heading: 'Have a project in mind?',
       sectionSubtitle:
-        'Reach out today to discuss custom web development, landing pages, or fullstack solutions.',
+        'Available for backend architecture, API integrations, cloud infrastructure, and fullstack web applications.',
       blockHeading: 'Have a project in mind?',
       blockText:
-        'Reach out directly to discuss backend architecture, API integrations, or fullstack web applications.',
+        'Available for backend architecture, API integrations, cloud infrastructure, and fullstack web applications.',
       email: 'azonubigoodnews@gmail.com',
       availability: 'Flexible with time-zone communication.',
     },
@@ -310,7 +310,7 @@ async function main() {
       readingTime: 9,
     },
     {
-      title: 'Dynamic Profile Endpoint (Express/Nodejs/Typescript)',
+      title: 'Dynamic Profile Endpoint (Express/Node.js/TypeScript)',
       slug: 'dynamic-profile-endpoint-expressnodejstypescript',
       tags: ['express', 'node', 'typescript', 'backend'],
       canonicalUrl:

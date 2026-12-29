@@ -1,7 +1,6 @@
 "use client";
 
 import { Reveal } from '@/components/motion/Reveal';
-import { SectionHeader } from '@/components/ui/SectionHeader';
 import { SocialLinks } from '@/components/site/SocialLinks';
 import { CopyIcon, MailIcon } from '@/components/ui/icons';
 import { useUIStore } from '@/store/ui';
@@ -23,18 +22,23 @@ export function Contact({ contact, socials, resumeUrl, index = '07' }: Props) {
   };
 
   return (
-    <section id="contact" data-cursor="contact" aria-label="Contact" className="scroll-mt-24 mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <section id="contact" data-cursor="contact" aria-label="Contact" className="scroll-mt-24 mx-auto max-w-6xl px-6 py-24 sm:px-8 lg:py-32">
       <Reveal>
-        <SectionHeader index={index} label={contact.subtitle} title={contact.heading} subtitle={contact.sectionSubtitle} />
-      </Reveal>
-      <Reveal delay={0.08}>
-        <div className="glass mt-8 p-6 sm:p-10">
-          <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
+        <div className="glass relative overflow-hidden p-7 sm:p-12">
+          <div aria-hidden className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-accent/15 blur-[90px]" />
+          <div className="relative grid gap-8 lg:grid-cols-2 lg:items-center">
             <div>
-              <h3 className="text-2xl font-semibold text-fg">{contact.blockHeading}</h3>
-              <p className="mt-3 leading-relaxed text-muted">{contact.blockText}</p>
-              <p className="mt-4 flex items-center gap-2 text-sm text-muted">
-                <span aria-hidden className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500" />
+              <p className="font-mono text-xs uppercase tracking-widest text-accent">
+                {index} — {contact.subtitle || 'Reach out'}
+              </p>
+              <h2 className="mt-3 text-3xl font-bold tracking-tight text-fg text-balance sm:text-4xl">
+                {contact.blockHeading || contact.heading}
+              </h2>
+              <p className="mt-3 max-w-xl leading-relaxed text-muted">
+                {contact.blockText || contact.sectionSubtitle}
+              </p>
+              <p className="mt-5 flex items-center gap-2 text-sm text-muted">
+                <span aria-hidden className="inline-block h-2 w-2 rounded-full bg-emerald-500" />
                 {contact.availability}
               </p>
             </div>

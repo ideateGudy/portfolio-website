@@ -210,7 +210,7 @@ export const fallbackExperience: ExperienceContent = {
       employmentType: 'Full-time',
       description:
         '• Built dynamic, responsive user interfaces and client-side applications. • Collaborated with the engineering team to implement clean JavaScript/TypeScript modules and integrated with RESTful backends.',
-      skills: ['Javascript', 'Typescript', 'Express.js', 'React'],
+      skills: ['JavaScript', 'TypeScript', 'Express.js', 'React'],
     },
   ],
 };
@@ -240,17 +240,17 @@ export const fallbackEducation: EducationContent = {
 
 export const fallbackProjectsHeader: ProjectsHeader = {
   title: 'Selected work', subtitle: 'Projects',
-  sectionTitle: 'A small selection of recent projects',
+  sectionTitle: 'Featured products & systems',
   sectionSubtitle:
-    'Real-world applications crafted with modern frontend architecture, interactive animations, and responsive design.',
+    'Production-grade platforms including VendDocket, WolePass, and Jamyrix — built with Next.js, NestJS, TypeScript, and resilient cloud infrastructure.',
 };
 
 export const fallbackContact: ContactContent = {
   title: 'Contact', subtitle: 'Reach out',
-  heading: 'Ready to take your digital presence to the next level?',
-  sectionSubtitle: 'Reach out today to discuss custom web development, landing pages, or fullstack solutions.',
+  heading: 'Have a project in mind?',
+  sectionSubtitle: 'Available for backend architecture, API integrations, cloud infrastructure, and fullstack web applications.',
   blockHeading: 'Have a project in mind?',
-  blockText: 'Reach out directly to discuss backend architecture, API integrations, or fullstack web applications.',
+  blockText: 'Available for backend architecture, API integrations, cloud infrastructure, and fullstack web applications.',
   email: 'azonubigoodnews@gmail.com',
   availability: 'Flexible with time-zone communication.',
 };
