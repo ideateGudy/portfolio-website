@@ -105,7 +105,6 @@ export default async function OpengraphImage() {
                 border: '1px solid rgba(255, 255, 255, 0.12)',
                 color: '#ECF3EF',
                 fontSize: '15px',
-                fontFamily: 'monospace',
                 fontWeight: 600,
               }}
             >

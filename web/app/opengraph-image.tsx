@@ -100,7 +100,6 @@ export default async function OpengraphImage() {
                 borderRadius: '32px',
                 objectFit: 'cover',
                 border: '4px solid rgba(52, 211, 153, 0.4)',
-                boxShadow: '0 20px 40px rgba(0,0,0,0.6)',
               }}
             />
           ) : null}
@@ -131,7 +130,6 @@ export default async function OpengraphImage() {
                 border: '1px solid rgba(255, 255, 255, 0.12)',
                 color: '#ECF3EF',
                 fontSize: '16px',
-                fontFamily: 'monospace',
                 fontWeight: 600,
               }}
             >
